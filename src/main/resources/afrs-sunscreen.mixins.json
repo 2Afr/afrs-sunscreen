@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "afr.sunscreen.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"SunscreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
