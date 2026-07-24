@@ -4,7 +4,7 @@
 ## Requirements
 - Minecraft 26.2
 - Fabric Mod Loader
-- Fabric API: Not required (If you only play with this mod installed)
+- Fabric API
 
 ## Compatibility
 This mod works in 26.2, support for previous versions and future ones when they release may be added in the future.
@@ -12,7 +12,7 @@ This mod works in 26.2, support for previous versions and future ones when they 
 ## Installation
 
 1. Install the Fabric Loader.
-2. Install Fabric API (If required).
+2. Install Fabric API.
 3. Place the mod `.jar` file into your `mods` folder.
 4. Launch Minecraft.
 
